@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jameel Memorial Hospital | 24/7 Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+        }
+        .nav-link:hover { color: #2563eb; border-bottom: 2px solid #2563eb; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-800 flex items-center">
+                <i class="fa-solid fa-hospital-user mr-2"></i> JAMEEL MEMORIAL
+            </div>
+            <div class="hidden lg:flex space-x-6 font-semibold">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#doctors" class="nav-link">Doctors</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="#booking" class="bg-blue-600 text-white px-6 py-2 rounded-full font-bold hover:bg-blue-700 transition">Book Now</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-bg h-[80vh] flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-4">Your Health, Our Priority</h1>
+            <p class="text-xl mb-8 opacity-90">Advanced Medical Excellence with a Compassionate Touch. Open 24 Hours for your family.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#booking" class="bg-white text-blue-700 px-8 py-3 rounded-lg font-bold text-lg hover:bg-gray-100">Get Appointment</a>
+                <a href="https://wa.me/94770000000" class="bg-green-500 text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-green-600"><i class="fab fa-whatsapp mr-2"></i>Quick Inquiry</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800" class="rounded-2xl shadow-2xl" alt="Hospital interior">
+            <div>
+                <h2 class="text-3xl font-bold text-blue-800 mb-6">About Jameel Memorial</h2>
+                <p class="text-gray-600 leading-relaxed mb-4">Founded with a vision to provide accessible healthcare, Jameel Memorial Hospital has grown into a leading multi-specialty center. We combine state-of-the-art technology with the expertise of top medical professionals.</p>
+                <ul class="space-y-3">
+                    <li><i class="fa-solid fa-check-circle text-green-500 mr-2"></i> 24/7 Emergency Care</li>
+                    <li><i class="fa-solid fa-check-circle text-green-500 mr-2"></i> Advanced Diagnostic Lab</li>
+                    <li><i class="fa-solid fa-check-circle text-green-500 mr-2"></i> Specialized Surgery Units</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Specialist Doctors</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=400" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold">Dr. A. Jameel</h4>
+                        <p class="text-blue-600 font-medium mb-2">Senior Consultant (General Medicine)</p>
+                        <p class="text-gray-500 text-sm italic">Mon - Sat: 09:00 AM - 05:00 PM</p>
+                        <a href="#booking" class="block text-center mt-4 border-2 border-blue-600 text-blue-600 py-2 rounded-lg hover:bg-blue-600 hover:text-white transition">Book Slot</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=400" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold">Dr. Sarah Farook</h4>
+                        <p class="text-blue-600 font-medium mb-2">Pediatrician (Child Specialist)</p>
+                        <p class="text-gray-500 text-sm italic">Tue, Thu, Fri: 04:00 PM - 08:00 PM</p>
+                        <a href="#booking" class="block text-center mt-4 border-2 border-blue-600 text-blue-600 py-2 rounded-lg hover:bg-blue-600 hover:text-white transition">Book Slot</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-white text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12">Our Medical Services</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="p-8 border rounded-xl hover:bg-blue-600 hover:text-white transition group">
+                    <i class="fa-solid fa-microscope text-4xl mb-4 text-blue-600 group-hover:text-white"></i>
+                    <h5 class="font-bold mb-2">Lab Reports</h5>
+                    <p class="text-sm opacity-80 text-gray-600 group-hover:text-white">Accurate & Fast diagnostic testing.</p>
+                </div>
+                <div class="p-8 border rounded-xl hover:bg-blue-600 hover:text-white transition group">
+                    <i class="fa-solid fa-truck-medical text-4xl mb-4 text-blue-600 group-hover:text-white"></i>
+                    <h5 class="font-bold mb-2">Emergency</h5>
+                    <p class="text-sm opacity-80 text-gray-600 group-hover:text-white">24/7 Ambulance & Trauma care.</p>
+                </div>
+                <div class="p-8 border rounded-xl hover:bg-blue-600 hover:text-white transition group">
+                    <i class="fa-solid fa-heart-pulse text-4xl mb-4 text-blue-600 group-hover:text-white"></i>
+                    <h5 class="font-bold mb-2">Cardiology</h5>
+                    <p class="text-sm opacity-80 text-gray-600 group-hover:text-white">Advanced heart health screening.</p>
+                </div>
+                <div class="p-8 border rounded-xl hover:bg-blue-600 hover:text-white transition group">
+                    <i class="fa-solid fa-capsules text-4xl mb-4 text-blue-600 group-hover:text-white"></i>
+                    <h5 class="font-bold mb-2">Pharmacy</h5>
+                    <p class="text-sm opacity-80 text-gray-600 group-hover:text-white">Full range of medicines available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12">What Our Patients Say</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto text-left">
+                <div class="bg-blue-800 p-8 rounded-lg italic">
+                    <p class="mb-4">"The care I received at Jameel Memorial was exceptional. The booking process was very smooth."</p>
+                    <span class="font-bold">- Mohamed Rizwan</span>
+                </div>
+                <div class="bg-blue-800 p-8 rounded-lg italic">
+                    <p class="mb-4">"Friendly staff and very professional doctors. Highly recommended for family health."</p>
+                    <span class="font-bold">- Mrs. Fathema</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-20 bg-white">
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12">
+            <div class="shadow-2xl p-8 rounded-2xl border">
+                <h3 class="text-2xl font-bold mb-6">Online Appointment</h3>
+                <form id="hospitalForm" class="space-y-4">
+                    <input type="text" id="name" placeholder="Full Name" required class="w-full p-3 bg-gray-50 border rounded-lg">
+                    <input type="tel" id="phone" placeholder="Phone Number" required class="w-full p-3 bg-gray-50 border rounded-lg">
+                    <select id="docSelect" class="w-full p-3 bg-gray-50 border rounded-lg">
+                        <option value="Dr Jameel">Dr. Jameel (General)</option>
+                        <option value="Dr Sarah">Dr. Sarah (Pediatrics)</option>
+                        <option value="Lab Service">Lab Service</option>
+                    </select>
+                    <input type="date" id="date" required class="w-full p-3 bg-gray-50 border rounded-lg">
+                    <textarea id="message" placeholder="Brief about your problem (Optional)" class="w-full p-3 bg-gray-50 border rounded-lg h-32"></textarea>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-4 rounded-lg font-bold shadow-lg hover:bg-blue-700 transition">Confirm via WhatsApp</button>
+                </form>
+            </div>
+
+            <div id="contact">
+                <h3 class="text-2xl font-bold mb-6">Our Location</h3>
+                <div class="bg-gray-200 h-64 rounded-xl mb-6 overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15843!2d81.8!3d7.4!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMjQnMDAuMCJOIDgxwrA0OCcwMC4wIkU!5e0!3m2!1sen!2slk!4v1620000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="space-y-4">
+                    <p><i class="fa fa-map-marker-alt text-blue-600 mr-2"></i> Main Branch, Kalmunai, Sri Lanka</p>
+                    <p><i class="fa fa-phone text-blue-600 mr-2"></i> +94 77 000 0000</p>
+                    <p><i class="fa fa-envelope text-blue-600 mr-2"></i> info@jameelmemorial.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-10 text-center">
+        <p>&copy; 2026 Jameel Memorial Hospital. All Rights Reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/94770000000?text=Hi, I have a general inquiry." class="fixed bottom-6 right-6 bg-green-500 text-white p-5 rounded-full shadow-2xl hover:scale-110 transition z-[100]">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script>
+        document.getElementById('hospitalForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const doctor = document.getElementById('docSelect').value;
+            const date = document.getElementById('date').value;
+            const msg = document.getElementById('message').value;
+
+            const waNum = "94770000000"; // Real hospital number replace pannunga
+            const text = `🏥 *Jameel Memorial Appointment*%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Doctor:* ${doctor}%0A*Date:* ${date}%0A*Notes:* ${msg}`;
+            
+            window.open(`https://wa.me/${waNum}?text=${text}`, '_blank');
+        });
+    </script>
+
+</body>
+</html>
